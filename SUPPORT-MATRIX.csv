@@ -1,0 +1,427 @@
+Tool,Category,Version,Route or key,Verification,Scope / limitation
+Extract PDF pages,PDF,v3,extract,Output checked,Export selected pages in the specified order. Supports ranges.
+Remove PDF pages,PDF,v3,delete,Output checked,Remove selected pages and keep the remaining pages.
+Duplicate PDF pages,PDF,v3,duplicate,Output checked,Insert a copy directly after each selected page.
+Reverse PDF pages,PDF,v3,reverse,Output checked,Reverse the document page order.
+Extract odd PDF pages,PDF,v3,odd,Output checked,"Keep pages 1, 3, 5 and so on."
+Extract even PDF pages,PDF,v3,even,Output checked,"Keep pages 2, 4, 6 and so on."
+Insert blank PDF pages,PDF,v3,blank,Output checked,Insert blank pages using adjacent page dimensions.
+Split PDF by range,PDF,v3,split-range,Output checked,"Create separate PDFs from semicolon-separated ranges, delivered in ZIP."
+Split PDF every N pages,PDF,v3,split-every,Output checked,Split into fixed-length documents in a ZIP.
+Alternate & mix PDFs,PDF,v3,mix,Output checked,Interleave pages from multiple PDFs in selected file order.
+Add PDF page numbers,PDF,v3,numbers,Output checked,Stamp page numbers; Latin characters for prefix.
+Bates numbering,PDF,v3,bates,Output checked,Stamp six-digit sequential numbers with an optional prefix.
+Add PDF header or footer,PDF,v3,header-footer,Output checked,Stamp the same Latin text on every page.
+Edit PDF metadata,PDF,v3,metadata,Output checked,"Set title, author, subject and keywords."
+Remove PDF metadata,PDF,v3,strip-metadata,Output checked,Remove standard document Info and document/page XMP metadata. Not a forensic sanitization tool.
+Inspect PDF,PDF,v3,inspect,Output checked,"Download JSON of page sizes, rotation, standard metadata and form fields. Encrypted PDFs cannot be inspected."
+Crop PDF margins,PDF,v3,crop-pdf,Output checked,Set the visible crop box. Hidden content is not deleted.
+Resize PDF pages,PDF,v3,resize-pdf,Output checked,Fit pages to standard paper. Annotations and form interactivity may be lost.
+Multiple PDF pages per sheet,PDF,v3,nup,Output checked,Fit 2 or 4 pages per sheet; static page content only.
+PDF booklet maker,PDF,v3,booklet,Output checked,Create two-up sheets in saddle-stitch page order; adds blanks as needed.
+Remove PDF annotations,PDF,v3,remove-annotations,Output checked,"Remove annotations and interactive fields, including comments, links and widgets."
+Flatten PDF forms,PDF,v3,flatten-forms,Output checked,Convert supported form fields into static content.
+Create fillable PDF form,PDF,v3,form-create,Output checked,Create a one-page fillable form with up to 15 text fields.
+Fill PDF form fields,PDF,v3,fill-form,Output checked,Fill existing AcroForm fields using a JSON object. Inspect PDF to discover field names.
+Resave readable PDF,PDF,v3,repair-resave,Output checked,Rewrite PDFs the parser can already open; cannot repair severely corrupted or encrypted files.
+Combine images into PDF,PDF,v3,images-pdf,Output checked,"One image per page; PNG/JPEG direct embedding, other formats depend on browser."
+Compare PDF text,PDF,v3,compare-text,Browser-dependent; integration not tested,Compare extracted text line by line; not semantic or visual diff.
+PDF to WebP,PDF,v3,pdf-webp,Browser-dependent; integration not tested,Render each PDF page to WebP. Multi-page output is ZIP.
+Grayscale PDF,PDF,v3,pdf-gray,Browser-dependent; integration not tested,Render pages as grayscale images. Searchable original text and forms are lost.
+Searchable scanned PDF (English),PDF,v3,ocr-pdf,Browser-dependent; integration not tested,Render scans and add an approximate invisible English text layer; text selection is not position-accurate. 30 pages maximum.
+Flip image horizontally,Image,v3,flip-h,Browser-dependent; integration not tested,Mirror an image horizontally.
+Flip image vertically,Image,v3,flip-v,Browser-dependent; integration not tested,Mirror an image vertically.
+Invert image colors,Image,v3,invert,Browser-dependent; integration not tested,Apply a pixel color filter.
+Sepia image,Image,v3,sepia,Browser-dependent; integration not tested,Apply a pixel color filter.
+Adjust image brightness,Image,v3,brightness,Browser-dependent; integration not tested,Apply the selected effect to the entire image.
+Adjust image contrast,Image,v3,contrast,Browser-dependent; integration not tested,Apply the selected effect to the entire image.
+Black and white threshold,Image,v3,threshold,Browser-dependent; integration not tested,Apply the selected effect to the entire image.
+Blur entire image,Image,v3,blur,Browser-dependent; integration not tested,Apply the selected effect to the entire image.
+Pixelate image,Image,v3,pixelate,Browser-dependent; integration not tested,Apply the selected effect to the entire image.
+Crop image by coordinates,Image,v3,crop-exact,Browser-dependent; integration not tested,Crop a rectangular pixel region; values are clamped to image bounds.
+Inspect image dimensions,Image,v3,image-info,Browser-dependent; integration not tested,"Download dimensions, aspect ratio, file size and type as JSON."
+Extract image color palette,Image,v3,color-palette,Browser-dependent; integration not tested,Approximate dominant colors from a 64×64 sample.
+Image to Base64 data URL,Image,v3,image-base64,Browser-dependent; integration not tested,Export source bytes as a Base64 data URL.
+Split image into tiles,Image,v3,image-split,Browser-dependent; integration not tested,Split a picture into a grid of PNG tiles in ZIP.
+Make image collage,Image,v3,image-collage,Browser-dependent; integration not tested,Fit selected images into a grid on a white canvas.
+Image caption / meme,Image,v3,caption-image,Browser-dependent; integration not tested,Add a caption along the bottom of an image.
+Re-encode image without metadata,Image,v3,strip-image,Browser-dependent; integration not tested,Re-render and export pixels without original EXIF metadata.
+Trim audio to WAV,Audio,v3,audio-trim,Browser-dependent; integration not tested,Keep a time interval; decoded PCM WAV output.
+Adjust audio volume,Audio,v3,audio-volume,Browser-dependent; integration not tested,Change amplitude and export WAV; high gain may clip.
+Normalize audio peak,Audio,v3,audio-normalize,Browser-dependent; integration not tested,Scale peak amplitude to 98% and export WAV.
+Convert audio to mono,Audio,v3,audio-mono,Browser-dependent; integration not tested,Average channels and save mono WAV.
+Change audio speed,Audio,v3,audio-speed,Browser-dependent; integration not tested,"Resample PCM, changing speed and pitch together."
+Merge audio into WAV,Audio,v3,audio-merge,Browser-dependent; integration not tested,Concatenate browser-decodable audio tracks in selected order.
+Inspect audio,Audio,v3,audio-info,Browser-dependent; integration not tested,"Download decoded duration, channels and sample rate."
+Capture video frame,Video,v3,video-frame,Browser-dependent; integration not tested,Export a PNG frame at a selected time; browser codec support required.
+Inspect video,Video,v3,video-info,Browser-dependent; integration not tested,Download video dimensions and duration as JSON.
+Create ZIP from files,Archive,v3,zip-batch,Output checked,Pack up to 20 selected files into a ZIP archive.
+Calculate file checksum,Data & developer,v3,hash,Output checked,SHA hash locally; requires HTTPS or a local file browser context.
+Format JSON,Data & developer,v3,json-format,Output checked,Validate and pretty-print JSON with two-space indentation.
+Minify JSON,Data & developer,v3,json-minify,Output checked,Validate and remove JSON formatting whitespace.
+Text file statistics,Data & developer,v3,text-stats,Output checked,"Count characters, words, lines and bytes."
+Remove duplicate text lines,Data & developer,v3,text-dedupe,Output checked,Keep first occurrence of each exact line.
+Sort text lines,Data & developer,v3,text-sort,Output checked,Sort lines with locale-aware ordering.
+Find text in file,Data & developer,v3,text-find,Output checked,Export matching lines and line numbers.
+CSV table to PDF,Document,v3,csv-pdf,Output checked,"Convert comma-separated data to a searchable, Unicode PDF table; up to 3,000 rows and 30 columns."
+Edit PDF,PDF tools,v2 retained,Edit PDF,Retained; not individually retested,Original implementation and limits
+Merge PDF,PDF tools,v2 retained,Merge PDF,Output checked,Original implementation and limits
+Split PDF,PDF tools,v2 retained,Split PDF,Output checked,Original implementation and limits
+Compress PDF,PDF tools,v2 retained,Compress PDF,Retained; not individually retested,Original implementation and limits
+Rotate PDF,PDF tools,v2 retained,Rotate PDF,Output checked,Original implementation and limits
+Watermark PDF,PDF tools,v2 retained,Watermark PDF,Retained; not individually retested,Original implementation and limits
+Extract Text,PDF tools,v2 retained,Extract Text,Retained; not individually retested,Original implementation and limits
+Organize PDF,PDF tools,v2 retained,Organize PDF,Output checked,Original implementation and limits
+Redact PDF,PDF tools,v2 retained,Redact PDF,Retained; not individually retested,Original implementation and limits
+Flatten PDF,PDF tools,v2 retained,Flatten PDF,Retained; not individually retested,Original implementation and limits
+Compress image,Image tools,v2 retained,Compress image,Retained; not individually retested,Original implementation and limits
+Resize image,Image tools,v2 retained,Resize image,Retained; not individually retested,Original implementation and limits
+Crop image,Image tools,v2 retained,Crop image,Retained; not individually retested,Original implementation and limits
+Remove background,Image tools,v2 retained,Remove background,Retained; not individually retested,Original implementation and limits
+Upscale image,Image tools,v2 retained,Upscale image,Retained; not individually retested,Original implementation and limits
+Rotate image,Image tools,v2 retained,Rotate image,Retained; not individually retested,Original implementation and limits
+Watermark image,Image tools,v2 retained,Watermark image,Retained; not individually retested,Original implementation and limits
+Remove image metadata,Image tools,v2 retained,Remove image metadata,Retained; not individually retested,Original implementation and limits
+Grayscale image,Image tools,v2 retained,Grayscale image,Retained; not individually retested,Original implementation and limits
+Sketch image,Image tools,v2 retained,Sketch image,Retained; not individually retested,Original implementation and limits
+Merge images,Image tools,v2 retained,Merge images,Retained; not individually retested,Original implementation and limits
+AAC to WAV,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+AIFF to WAV,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ANY to GZ,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ANY to ZIP,Conversion,v2 retained,Dedicated page,Output checked,Original conversion; codec/font/layout limits apply
+ASCII to BASE64,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ASCII to BINARY,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ASCII to CRLF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ASCII to DOCX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ASCII to EPUB,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ASCII to HEX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ASCII to HTML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ASCII to LF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ASCII to PDF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ASCII to RTF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ASCII to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ASCII to URL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ASCII to UTF-16,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ASCII to UTF-8,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ASS to SRT,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ASS to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ASS to VTT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+AVIF to BMP,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+AVIF to ICO,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+AVIF to JPEG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+AVIF to JPG,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+AVIF to PDF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+AVIF to PNG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+AVIF to WEBP,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+BASE64 to TXT,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+BMP to ICO,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+BMP to JPEG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+BMP to JPG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+BMP to PDF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+BMP to PNG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+BMP to WEBP,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CRLF to BASE64,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CRLF to BINARY,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CRLF to DOCX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CRLF to EPUB,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CRLF to HEX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CRLF to HTML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CRLF to LF,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CRLF to PDF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CRLF to RTF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CRLF to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CRLF to URL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CRLF to UTF-16,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CRLF to UTF-8,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CSV to GEOJSON,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CSV to HTML,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CSV to JSON,Conversion,v2 retained,Dedicated page,Output checked,Original conversion; codec/font/layout limits apply
+CSV to JSONL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CSV to SQL,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CSV to TSV,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CSV to VCF,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CSV to XLSX,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+CSV to XML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+DER to PEM,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+DOCX to EPUB,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+DOCX to HTML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+DOCX to PDF,Conversion,v2 retained,Dedicated page,Output checked,Original conversion; codec/font/layout limits apply
+DOCX to RTF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+DOCX to TXT,Conversion,v2 retained,Dedicated page,Output checked,Original conversion; codec/font/layout limits apply
+EML to BASE64,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+EML to BINARY,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+EML to CRLF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+EML to DOCX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+EML to EPUB,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+EML to HEX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+EML to HTML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+EML to LF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+EML to PDF,Conversion,v2 retained,Dedicated page,Output checked,Original conversion; codec/font/layout limits apply
+EML to RTF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+EML to TXT,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+EML to URL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+EML to UTF-16,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+EML to UTF-8,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+FLAC to WAV,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+GEOJSON to KML,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+GIF to BMP,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+GIF to ICO,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+GIF to JPEG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+GIF to JPG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+GIF to PDF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+GIF to PNG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+GIF to WEBP,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+GZ to ANY,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HEX to TXT,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTM to BASE64,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTM to BINARY,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTM to CRLF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTM to DOCX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTM to EPUB,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTM to HEX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTM to HTML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTM to LF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTM to PDF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTM to RTF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTM to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTM to URL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTM to UTF-16,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTM to UTF-8,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTML to BASE64,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTML to BINARY,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTML to CRLF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTML to DOCX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTML to EPUB,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTML to HEX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTML to LF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTML to PDF,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTML to RTF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTML to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTML to URL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTML to UTF-16,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+HTML to UTF-8,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ICO to BMP,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ICO to JPEG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ICO to JPG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ICO to PDF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ICO to PNG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ICO to WEBP,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ICS to CSV,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JPEG to BMP,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JPEG to ICO,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JPEG to JPG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JPEG to PDF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JPEG to PNG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JPEG to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JPEG to WEBP,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JPG to BMP,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JPG to ICO,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JPG to JPEG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JPG to PDF,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JPG to PNG,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JPG to TXT,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JPG to WEBP,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JPG to XLSX,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JSON to CSV,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JSON to HTML,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JSON to JSONL,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JSON to SQL,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JSON to TSV,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JSON to XLSX,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JSON to XML,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JSONL to CSV,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JSONL to HTML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JSONL to JSON,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JSONL to SQL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JSONL to TSV,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JSONL to XLSX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+JSONL to XML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+KMZ to KML,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LF to BASE64,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LF to BINARY,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LF to CRLF,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LF to DOCX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LF to EPUB,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LF to HEX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LF to HTML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LF to PDF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LF to RTF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LF to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LF to URL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LF to UTF-16,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LF to UTF-8,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to BASE64,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to BINARY,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to CRLF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to CSV,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to DOCX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to EPUB,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to HEX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to HTML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to JSON,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to JSONL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to LF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to PDF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to RTF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to SQL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to TSV,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to URL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to UTF-16,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to UTF-8,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to XLSX,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+LOG to XML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+M4A to WAV,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MD to BASE64,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MD to BINARY,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MD to CRLF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MD to DOCX,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MD to EPUB,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MD to HEX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MD to HTML,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MD to LF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MD to PDF,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MD to RTF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MD to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MD to URL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MD to UTF-16,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MD to UTF-8,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MOV to PNG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MOV to WAV,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MP3 to WAV,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MP4 to PNG,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MP4 to WAV,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+MSG to PDF,Conversion,v2 retained,Dedicated page,Output checked,Original conversion; codec/font/layout limits apply
+OBJ to STL,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+OGG to WAV,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+OPUS to WAV,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+OTF to WOFF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+OVA to OVF,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PDF to DOCX,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PDF to EPUB,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PDF to HTML,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PDF to JPEG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PDF to JPG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PDF to PNG,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PDF to TXT,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PDF to XLSX,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PEM to DER,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PNG to BMP,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PNG to ICO,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PNG to JPEG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PNG to JPG,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PNG to PDF,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PNG to TXT,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PNG to WEBP,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PNG to XLSX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PPTX to HTML,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PPTX to PDF,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+PPTX to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+RTF to BASE64,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+RTF to BINARY,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+RTF to CRLF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+RTF to DOCX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+RTF to EPUB,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+RTF to HEX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+RTF to HTML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+RTF to LF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+RTF to PDF,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+RTF to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+RTF to URL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+RTF to UTF-16,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+RTF to UTF-8,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+SBV to SRT,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+SBV to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+SBV to VTT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+SRT to TXT,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+SRT to VTT,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+SSA to SRT,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+SSA to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+SSA to VTT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+STL to OBJ,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+SVG to BMP,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+SVG to ICO,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+SVG to JPEG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+SVG to JPG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+SVG to PDF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+SVG to PNG,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+SVG to WEBP,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TAR to ZIP,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TAR.GZ to ZIP,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TSV to CSV,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TSV to HTML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TSV to JSON,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TSV to JSONL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TSV to SQL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TSV to XLSX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TSV to XML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TTF to WOFF,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TTML to SRT,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TTML to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TTML to VTT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TXT to BASE64,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TXT to BINARY,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TXT to CRLF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TXT to DOCX,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TXT to EPUB,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TXT to HEX,Conversion,v2 retained,Dedicated page,Output checked,Original conversion; codec/font/layout limits apply
+TXT to HTML,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TXT to LF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TXT to PDF,Conversion,v2 retained,Dedicated page,Output checked,Original conversion; codec/font/layout limits apply
+TXT to RTF,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TXT to URL,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TXT to UTF-16,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+TXT to UTF-8,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-16 to BASE64,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-16 to BINARY,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-16 to CRLF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-16 to DOCX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-16 to EPUB,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-16 to HEX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-16 to HTML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-16 to LF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-16 to PDF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-16 to RTF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-16 to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-16 to URL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-16 to UTF-8,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-8 to BASE64,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-8 to BINARY,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-8 to CRLF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-8 to DOCX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-8 to EPUB,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-8 to HEX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-8 to HTML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-8 to LF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-8 to PDF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-8 to RTF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-8 to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-8 to URL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+UTF-8 to UTF-16,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+VCF to CSV,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+VTT to SRT,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+VTT to TXT,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+WEBM to PNG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+WEBM to WAV,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+WEBP to BMP,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+WEBP to ICO,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+WEBP to JPEG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+WEBP to JPG,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+WEBP to PDF,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+WEBP to PNG,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+XLSX to CSV,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+XLSX to HTML,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+XLSX to JSON,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+XLSX to PDF,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+XLSX to SQL,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+XLSX to TSV,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+XLSX to XML,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+XML to CSV,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+XML to HTML,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+XML to JSON,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+XML to JSONL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+XML to SQL,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+XML to TSV,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+XML to XLSX,Conversion,v2 retained,Quick converter,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ZIP to ANY,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
+ZIP to TAR.GZ,Conversion,v2 retained,Dedicated page,Retained; not individually retested,Original conversion; codec/font/layout limits apply
