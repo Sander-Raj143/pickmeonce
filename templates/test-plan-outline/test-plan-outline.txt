@@ -1,0 +1,25 @@
+TEST PLAN DOCUMENT
+
+Scope:
+[Enter details]
+
+Environment:
+[Enter details]
+
+Test data:
+[Enter details]
+
+Test cases:
+[Enter details]
+
+Expected results:
+[Enter details]
+
+Exit criteria:
+[Enter details]
+
+Evidence:
+[Enter details]
+
+Owner:
+[Enter details]

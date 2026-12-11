@@ -1,0 +1,28 @@
+LABORATORY REPORT TEMPLATE
+
+Experiment title:
+[Enter details]
+
+Aim:
+[Enter details]
+
+Hypothesis:
+[Enter details]
+
+Materials:
+[Enter details]
+
+Method:
+[Enter details]
+
+Results:
+[Enter details]
+
+Discussion:
+[Enter details]
+
+Safety and limitations:
+[Enter details]
+
+Conclusion:
+[Enter details]

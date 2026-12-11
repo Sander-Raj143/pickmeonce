@@ -1,0 +1,25 @@
+EVENT PLAN DOCUMENT
+
+Event:
+[Enter details]
+
+Purpose:
+[Enter details]
+
+Audience:
+[Enter details]
+
+Date and venue:
+[Enter details]
+
+Agenda:
+[Enter details]
+
+Resources:
+[Enter details]
+
+Safety and access:
+[Enter details]
+
+Contingency:
+[Enter details]

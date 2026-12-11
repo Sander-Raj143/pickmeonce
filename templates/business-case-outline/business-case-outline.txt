@@ -1,0 +1,25 @@
+BUSINESS CASE TEMPLATE
+
+Problem:
+[Enter details]
+
+Proposed options:
+[Enter details]
+
+Estimated costs:
+[Enter details]
+
+Expected benefits:
+[Enter details]
+
+Assumptions:
+[Enter details]
+
+Risks:
+[Enter details]
+
+Recommendation:
+[Enter details]
+
+Decision:
+[Enter details]

@@ -1,0 +1,22 @@
+CLIENT PROPOSAL TEMPLATE
+
+Client objective:
+[Enter details]
+
+Scope:
+[Enter details]
+
+Deliverables:
+[Enter details]
+
+Exclusions:
+[Enter details]
+
+Schedule:
+[Enter details]
+
+Price assumptions:
+[Enter details]
+
+Acceptance criteria:
+[Enter details]

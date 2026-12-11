@@ -1,0 +1,11 @@
+INCIDENT RECORD
+Incident ID:
+Severity:
+Time observed (include timezone):
+Affected systems:
+Evidence / symptoms:
+Impact:
+Actions and timestamps:
+Recovery validation:
+Follow-up owner:
+

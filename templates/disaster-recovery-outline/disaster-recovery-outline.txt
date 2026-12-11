@@ -1,0 +1,22 @@
+DISASTER RECOVERY PLANNING WORKSHEET
+
+Systems in scope:
+[Enter details]
+
+Recovery objectives:
+[Enter details]
+
+Dependencies:
+[Enter details]
+
+Restore steps:
+[Enter details]
+
+Test procedure:
+[Enter details]
+
+Communications:
+[Enter details]
+
+Review:
+[Enter details]

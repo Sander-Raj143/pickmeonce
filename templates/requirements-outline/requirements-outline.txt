@@ -1,0 +1,22 @@
+REQUIREMENTS SPECIFICATION
+
+Purpose:
+[Enter details]
+
+Stakeholders:
+[Enter details]
+
+Functional requirements:
+[Enter details]
+
+Quality requirements:
+[Enter details]
+
+Dependencies:
+[Enter details]
+
+Constraints:
+[Enter details]
+
+Acceptance criteria:
+[Enter details]

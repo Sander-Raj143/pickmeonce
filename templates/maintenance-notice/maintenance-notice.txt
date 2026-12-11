@@ -1,0 +1,19 @@
+MAINTENANCE NOTIFICATION TEMPLATE
+
+Audience:
+[Enter details]
+
+Affected service:
+[Enter details]
+
+Approved window and timezone:
+[Enter details]
+
+Expected impact:
+[Enter details]
+
+Support contact:
+[Enter details]
+
+Completion notice:
+[Enter details]
