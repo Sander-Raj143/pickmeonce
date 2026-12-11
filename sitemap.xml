@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.pickmeonce.com/</loc></url>
+  <url><loc>https://www.pickmeonce.com/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.pickmeonce.com/tools/</loc></url>
   <url><loc>https://www.pickmeonce.com/extract-pdf-pages/</loc></url>
   <url><loc>https://www.pickmeonce.com/remove-pdf-pages/</loc></url>
@@ -49,7 +49,7 @@
   <url><loc>https://www.pickmeonce.com/make-image-collage/</loc></url>
   <url><loc>https://www.pickmeonce.com/image-caption-meme/</loc></url>
   <url><loc>https://www.pickmeonce.com/re-encode-image-without-metadata/</loc></url>
-  <url><loc>https://www.pickmeonce.com/trim-audio-to-wav/</loc></url>
+  <url><loc>https://www.pickmeonce.com/trim-audio-to-wav/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.pickmeonce.com/adjust-audio-volume/</loc></url>
   <url><loc>https://www.pickmeonce.com/normalize-audio-peak/</loc></url>
   <url><loc>https://www.pickmeonce.com/convert-audio-to-mono/</loc></url>
@@ -67,14 +67,14 @@
   <url><loc>https://www.pickmeonce.com/sort-text-lines/</loc></url>
   <url><loc>https://www.pickmeonce.com/find-text-in-file/</loc></url>
   <url><loc>https://www.pickmeonce.com/csv-table-to-pdf/</loc></url>
-  <url><loc>https://www.pickmeonce.com/word-to-pdf/</loc></url>
-  <url><loc>https://www.pickmeonce.com/pdf-to-word/</loc></url>
+  <url><loc>https://www.pickmeonce.com/word-to-pdf/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.pickmeonce.com/pdf-to-word/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.pickmeonce.com/pdf-to-epub/</loc></url>
   <url><loc>https://www.pickmeonce.com/docx-to-txt/</loc></url>
   <url><loc>https://www.pickmeonce.com/txt-to-pdf/</loc></url>
   <url><loc>https://www.pickmeonce.com/pdf-to-txt/</loc></url>
   <url><loc>https://www.pickmeonce.com/html-to-pdf/</loc></url>
-  <url><loc>https://www.pickmeonce.com/pdf-to-html/</loc></url>
+  <url><loc>https://www.pickmeonce.com/pdf-to-html/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.pickmeonce.com/md-to-pdf/</loc></url>
   <url><loc>https://www.pickmeonce.com/md-to-docx/</loc></url>
   <url><loc>https://www.pickmeonce.com/rtf-to-pdf/</loc></url>
@@ -82,17 +82,17 @@
   <url><loc>https://www.pickmeonce.com/md-to-html/</loc></url>
   <url><loc>https://www.pickmeonce.com/txt-to-docx/</loc></url>
   <url><loc>https://www.pickmeonce.com/txt-to-rtf/</loc></url>
-  <url><loc>https://www.pickmeonce.com/jpg-to-png/</loc></url>
-  <url><loc>https://www.pickmeonce.com/png-to-jpg/</loc></url>
+  <url><loc>https://www.pickmeonce.com/jpg-to-png/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.pickmeonce.com/png-to-jpg/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.pickmeonce.com/webp-to-png/</loc></url>
   <url><loc>https://www.pickmeonce.com/svg-to-png/</loc></url>
   <url><loc>https://www.pickmeonce.com/jpg-to-ico/</loc></url>
   <url><loc>https://www.pickmeonce.com/avif-to-jpg/</loc></url>
   <url><loc>https://www.pickmeonce.com/png-to-pdf/</loc></url>
   <url><loc>https://www.pickmeonce.com/pdf-to-png/</loc></url>
-  <url><loc>https://www.pickmeonce.com/png-to-webp/</loc></url>
+  <url><loc>https://www.pickmeonce.com/png-to-webp/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.pickmeonce.com/png-to-bmp/</loc></url>
-  <url><loc>https://www.pickmeonce.com/jpg-to-pdf/</loc></url>
+  <url><loc>https://www.pickmeonce.com/jpg-to-pdf/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.pickmeonce.com/mp4-to-png/</loc></url>
   <url><loc>https://www.pickmeonce.com/mp4-to-wav/</loc></url>
   <url><loc>https://www.pickmeonce.com/mp3-to-wav/</loc></url>
@@ -103,14 +103,14 @@
   <url><loc>https://www.pickmeonce.com/aac-to-wav/</loc></url>
   <url><loc>https://www.pickmeonce.com/xlsx-to-pdf/</loc></url>
   <url><loc>https://www.pickmeonce.com/pdf-to-xlsx/</loc></url>
-  <url><loc>https://www.pickmeonce.com/excel-to-csv/</loc></url>
+  <url><loc>https://www.pickmeonce.com/excel-to-csv/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.pickmeonce.com/csv-to-xlsx/</loc></url>
   <url><loc>https://www.pickmeonce.com/xlsx-to-json/</loc></url>
   <url><loc>https://www.pickmeonce.com/xlsx-to-xml/</loc></url>
   <url><loc>https://www.pickmeonce.com/xlsx-to-html/</loc></url>
   <url><loc>https://www.pickmeonce.com/csv-to-tsv/</loc></url>
   <url><loc>https://www.pickmeonce.com/tsv-to-csv/</loc></url>
-  <url><loc>https://www.pickmeonce.com/csv-to-json/</loc></url>
+  <url><loc>https://www.pickmeonce.com/csv-to-json/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.pickmeonce.com/csv-to-html/</loc></url>
   <url><loc>https://www.pickmeonce.com/pptx-to-pdf/</loc></url>
   <url><loc>https://www.pickmeonce.com/pptx-to-html/</loc></url>
@@ -138,7 +138,7 @@
   <url><loc>https://www.pickmeonce.com/obj-to-stl/</loc></url>
   <url><loc>https://www.pickmeonce.com/stl-to-obj/</loc></url>
   <url><loc>https://www.pickmeonce.com/eml-to-pdf/</loc></url>
-  <url><loc>https://www.pickmeonce.com/msg-to-pdf/</loc></url>
+  <url><loc>https://www.pickmeonce.com/msg-to-pdf/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.pickmeonce.com/eml-to-txt/</loc></url>
   <url><loc>https://www.pickmeonce.com/vcf-to-csv/</loc></url>
   <url><loc>https://www.pickmeonce.com/csv-to-vcf/</loc></url>
@@ -172,17 +172,17 @@
   <url><loc>https://www.pickmeonce.com/log-to-csv/</loc></url>
   <url><loc>https://www.pickmeonce.com/log-to-json/</loc></url>
   <url><loc>https://www.pickmeonce.com/log-to-xlsx/</loc></url>
-  <url><loc>https://www.pickmeonce.com/edit-pdf/</loc></url>
-  <url><loc>https://www.pickmeonce.com/merge-pdf/</loc></url>
-  <url><loc>https://www.pickmeonce.com/split-pdf/</loc></url>
-  <url><loc>https://www.pickmeonce.com/compress-pdf/</loc></url>
+  <url><loc>https://www.pickmeonce.com/edit-pdf/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.pickmeonce.com/merge-pdf/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.pickmeonce.com/split-pdf/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://www.pickmeonce.com/compress-pdf/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.pickmeonce.com/rotate-pdf/</loc></url>
   <url><loc>https://www.pickmeonce.com/watermark-pdf/</loc></url>
   <url><loc>https://www.pickmeonce.com/extract-text/</loc></url>
   <url><loc>https://www.pickmeonce.com/organize-pdf/</loc></url>
   <url><loc>https://www.pickmeonce.com/redact-pdf/</loc></url>
   <url><loc>https://www.pickmeonce.com/flatten-pdf/</loc></url>
-  <url><loc>https://www.pickmeonce.com/compress-image/</loc></url>
+  <url><loc>https://www.pickmeonce.com/compress-image/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://www.pickmeonce.com/resize-image/</loc></url>
   <url><loc>https://www.pickmeonce.com/crop-image/</loc></url>
   <url><loc>https://www.pickmeonce.com/remove-background/</loc></url>
@@ -436,4 +436,4 @@
   <url><loc>https://www.pickmeonce.com/cookie-policy/</loc></url>
   <url><loc>https://www.pickmeonce.com/copyright-policy/</loc></url>
   <url><loc>https://www.pickmeonce.com/faq/</loc></url>
-</urlset>
+<url><loc>https://www.pickmeonce.com/guides/</loc><lastmod>2026-12-11</lastmod></url><url><loc>https://www.pickmeonce.com/guides/pdf-vs-docx/</loc><lastmod>2026-12-11</lastmod></url><url><loc>https://www.pickmeonce.com/guides/pdf-compression/</loc><lastmod>2026-12-11</lastmod></url><url><loc>https://www.pickmeonce.com/guides/web-image-formats/</loc><lastmod>2026-12-11</lastmod></url><url><loc>https://www.pickmeonce.com/guides/csv-json/</loc><lastmod>2026-12-11</lastmod></url><url><loc>https://www.pickmeonce.com/guides/email-to-pdf/</loc><lastmod>2026-12-11</lastmod></url></urlset>
