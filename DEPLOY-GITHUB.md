@@ -1,42 +1,33 @@
-# PickMeOnce File Studio v3.7 — GitHub Pages SEO edition
+# PickMeOnce v4.3 — Complete GitHub Pages deployment
 
-Prepared for https://www.pickmeonce.com/ and the existing sander-raj143/pickmeonce repository.
+This archive is the **complete static website**, not an overlay. It contains the original file conversion site, the cumulative Workspace v4.1 expansion, the v4.2 PDF editor and Learning Center, and the recovered routes from the Search Console review. There is no need to install the separate ZIPs or run the previous patch installers.
 
-## Upload on Windows (recommended: GitHub Desktop)
+## Deploy safely
+1. Extract the archive into a new folder, for example C:\Users\SANDER\Downloads\PickMeOnce-v4.3-Full-Website.
+2. In GitHub Desktop, open the existing PickMeOnce repository. Back up or commit any outstanding changes; create a review branch if desired.
+3. Copy the **contents** of the extracted folder into the repository's configured Pages publishing root. It must contain index.html, assets/, CNAME, ads.txt, sitemap.xml and .nojekyll. Include hidden files. Select Replace if prompted. Do not delete the .git directory, workflows, or custom account-verification files. Do not upload the ZIP itself.
+   - If the live repository has changes not present in the saved source packages, review the diff instead of replacing those changes blindly.
+4. In a terminal within the local site folder, run (requires Python): python -m http.server 8000 --bind 127.0.0.1
+5. In Chrome or Edge, open http://127.0.0.1:8000/. Test the homepage, PDF editor, one original conversion, workspace, Learning Center, several restored routes and a native template download. Use non-sensitive samples, not production files.
+6. Review the Git diff, commit, and push to the branch already configured for GitHub Pages. Wait for successful deployment in GitHub Actions/Pages. Custom domain and HTTPS settings should stay unchanged.
+7. Verify the deployed homepage and /ads.txt, /robots.txt, /sitemap.xml, /guides/, /learn/, /workspace/restored-tools/, /templates/first-90-days-outline/, /professionals/meeting-agenda/ and /webm-to-wav/.
+8. Resubmit https://www.pickmeonce.com/sitemap.xml in Google Search Console after successful deployment. Use URL Inspection for the important pages. A valid sitemap does not guarantee indexing.
 
-This ZIP contains a top-level directory. Extract it before uploading. Do not upload the ZIP itself.
+## What is included
+- All original conversion tool files and local libraries, retaining browser-only conversions.
+- PDF editor formatting controls and overlay export preserving original PDF content on ordinary edits; original text remains recoverable beneath visual replacements. Exact source font matching and Word-like text reflow are not guaranteed. Secure redaction must be independently verified.
+- Five structured courses, 40 practical lessons, plus the 15 previously supplied short learning guides; browser-local progress.
+- v4.1 workspace with 170 tools, 100 template pages and downloadable native Office/TXT/CSV templates.
+- Restored route catalogue and 785 canonical sitemap URLs; 44 priority URLs.
+- Existing ca-pub-1205681429707907 verification meta, ads.txt, CNAME and .nojekyll; unchanged AdSense tag placement on six informational guides, no new advertising scripts.
+- Updated privacy and cookie notice wording to include local workspace and learning storage. Confirm legal and consent settings with your actual deployment.
 
-1. Open GitHub Desktop and sign in to your GitHub account.
-2. Select File > Clone repository and choose sander-raj143/pickmeonce. If already cloned, select that repository and Fetch origin, then Pull origin if available.
-3. Open the cloned local repository (Repository > Show in Explorer).
-4. Copy **the contents** of the extracted PickMeOnce-GitHub-SEO-v3.7 folder into the repository root, not the enclosing folder. Replace the old index.html when Windows prompts. Do not replace/delete the .git folder. Leave unrelated existing files unchanged.
-5. Confirm the root contains index.html, robots.txt, sitemap.xml, CNAME, .nojekyll, favicon.ico, assets/, tools/, word-to-pdf/, merge-pdf/ and the other tool folders. Enable display of hidden files and file extensions in Explorer.
-6. GitHub Desktop shows the changed and added files. Commit to main with a message such as "PickMeOnce v3.7 SEO upgrade". Push origin.
-7. In GitHub repository Settings > Pages, keep Deploy from a branch, main, / (root), custom domain www.pickmeonce.com, and Enforce HTTPS. Wait for the Pages deployment to finish under Actions.
-8. Open https://www.pickmeonce.com/, https://www.pickmeonce.com/word-to-pdf/ and https://www.pickmeonce.com/merge-pdf/. Try a non-sensitive sample conversion and download the result.
-9. Open https://www.pickmeonce.com/robots.txt and https://www.pickmeonce.com/sitemap.xml. Google Search Console > Sitemaps: submit sitemap.xml. URL Inspection: request indexing of the homepage and priority pages.
+## Verification
+- 785 HTML files and 785 unique sitemap URLs; all URL targets exist and have matching canonical entries.
+- 21,449 local link/asset references and 3,331 external-script integrity checks; no failures in the static check.
+- All 365 URLs in the provided Crawled - currently not indexed workbook resolve to local files in the archive. The workbook is not the distinct Not found (404) report; no live HTTP or indexing guarantee.
+- Editor wrapper/module, workspace JS and course progress JS syntax checked. Earlier structural PDF export test preserved original searchable text. Full interactive browser testing remains pending (Chromium binary unavailable). Windows and production deployments were not performed here.
+- Source baseline: saved GitHub SEO v4.0 full website (including current advertising/privacy changes), Workspace v4.1 cumulative overlay and PDF/Learning v4.2 upgrade. The actual live repository may contain newer manual modifications; review the diff before push.
 
-There are more than 100 files, so use GitHub Desktop or Git rather than the browser's file uploader. GitHub Pages hosts static HTML; there is no server-side conversion. Keep your existing Cloudflare DNS, domain verification TXT record, CNAME and HTTPS configuration.
-
-## What changed
-
-- 426 unique dedicated tool URLs: 191 previously featured tools and 235 existing quick-converter pairs; all still use the original local conversion implementation.
-- 436 sitemap entries (homepage, all-tools directory, 426 tool pages and eight company pages).
-- Unique canonical URLs, titles, descriptions, Open Graph metadata, site and page JSON-LD, a branded favicon, crawlable internal links, tool instructions, limitations, related links and FAQs.
-- The homepage remains self-contained with inline conversion libraries. The individual hosted pages use seven integrity-checked same-origin JavaScript assets shared between all tool pages. No CDN or external conversion API.
-- The homepage layout, featured catalog, quick converter, saved tools, PDF editor and Unicode document/email conversion engines are retained. The additional 235 pairs are accessible through the SEO directory but do not duplicate the existing 191-card grid.
-
-## Limitations
-
-The search engine chooses whether and when to index the pages and how to rank or display results. Some tools are browser/codec/font dependent and the prior support matrix records which conversion outputs were tested. New SEO routing and source integrity are checked in this release; not all 426 conversion outputs have been rerun. Conversion results may differ from the original source formatting. The hosted pages require the shared assets to load from this site before processing; the standalone homepage still embeds its libraries. GitHub Pages does not supply your Ubuntu Nginx response headers.
-
-This is a GitHub Pages deployment package, not a replacement Ubuntu installer: no install/update shell scripts are required here.
-
-## v3.7
-Eight company pages and footer added. See ADVERTISING-SETUP.md. Ads disabled.
-
-## v3.7 AdSense verification
-Root ads.txt and homepage verification meta tag included. No advertising scripts enabled. After deployment check /ads.txt and the homepage source, then select Meta tag in AdSense and Verify.
-
-## v3.8 update
-Copy all package contents to repository root, including assets, guides and both sitemaps. Retain any domain verification files. After deployment submit sitemap.xml or start with sitemap-priority.xml in Search Console. Inspect homepage and priority pages, then test conversions. Recheck PageSpeed Insights on mobile. Do not delete existing URLs.
+Do not replace the existing DNS records or disable HTTPS. Advertising and commercial hosting must comply with the actual hosting provider's terms and Google's policies; review ADVERTISING-SETUP.md before monetizing.
+- Local HTTP smoke test: 815 unique URLs (all sitemap routes, report URLs and key supporting files) returned HTTP 200 with nonempty bodies.
